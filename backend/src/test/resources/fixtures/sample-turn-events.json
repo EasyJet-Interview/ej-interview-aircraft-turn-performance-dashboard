@@ -1,0 +1,162 @@
+[
+  {
+    "eventId": "1",
+    "flightNumber": "EZY8101",
+    "airportCode": "LGW",
+    "eventType": "aircraftArrival",
+    "state": "COMPLETED",
+    "eventDateTime": "2026-08-03T06:02:00"
+  },
+  {
+    "eventId": "2",
+    "flightNumber": "EZY8101",
+    "airportCode": "LGW",
+    "eventType": "aircraftUnloading",
+    "state": "STARTED",
+    "eventDateTime": "2026-08-03T06:04:00"
+  },
+  {
+    "eventId": "3",
+    "flightNumber": "EZY8101",
+    "airportCode": "LGW",
+    "eventType": "aircraftUnloading",
+    "state": "COMPLETED",
+    "eventDateTime": "2026-08-03T06:10:00"
+  },
+  {
+    "eventId": "4",
+    "flightNumber": "EZY8101",
+    "airportCode": "LGW",
+    "eventType": "aircraftCleaning",
+    "state": "STARTED",
+    "eventDateTime": "2026-08-03T06:11:00"
+  },
+  {
+    "eventId": "5",
+    "flightNumber": "EZY8101",
+    "airportCode": "LGW",
+    "eventType": "aircraftCleaning",
+    "state": "COMPLETED",
+    "eventDateTime": "2026-08-03T06:15:00"
+  },
+  {
+    "eventId": "6",
+    "flightNumber": "EZY8101",
+    "airportCode": "LGW",
+    "eventType": "aircraftLoading",
+    "state": "STARTED",
+    "eventDateTime": "2026-08-03T06:16:00"
+  },
+  {
+    "eventId": "7",
+    "flightNumber": "EZY8101",
+    "airportCode": "LGW",
+    "eventType": "aircraftLoading",
+    "state": "COMPLETED",
+    "eventDateTime": "2026-08-03T06:26:00"
+  },
+  {
+    "eventId": "8",
+    "flightNumber": "EZY8101",
+    "airportCode": "LGW",
+    "eventType": "departurePreparation",
+    "state": "STARTED",
+    "eventDateTime": "2026-08-03T06:27:00"
+  },
+  {
+    "eventId": "9",
+    "flightNumber": "EZY8101",
+    "airportCode": "LGW",
+    "eventType": "departurePreparation",
+    "state": "COMPLETED",
+    "eventDateTime": "2026-08-03T06:31:00"
+  },
+  {
+    "eventId": "10",
+    "flightNumber": "EZY8101",
+    "airportCode": "LGW",
+    "eventType": "aircraftDeparture",
+    "state": "COMPLETED",
+    "eventDateTime": "2026-08-03T06:36:00"
+  },
+  {
+    "eventId": "11",
+    "flightNumber": "EZY8201",
+    "airportCode": "LTN",
+    "eventType": "aircraftArrival",
+    "state": "COMPLETED",
+    "eventDateTime": "2026-08-04T07:00:00"
+  },
+  {
+    "eventId": "12",
+    "flightNumber": "EZY8201",
+    "airportCode": "LTN",
+    "eventType": "aircraftUnloading",
+    "state": "STARTED",
+    "eventDateTime": "2026-08-04T07:02:00"
+  },
+  {
+    "eventId": "13",
+    "flightNumber": "EZY8201",
+    "airportCode": "LTN",
+    "eventType": "aircraftUnloading",
+    "state": "COMPLETED",
+    "eventDateTime": "2026-08-04T07:12:00"
+  },
+  {
+    "eventId": "14",
+    "flightNumber": "EZY8201",
+    "airportCode": "LTN",
+    "eventType": "aircraftCleaning",
+    "state": "STARTED",
+    "eventDateTime": "2026-08-04T07:13:00"
+  },
+  {
+    "eventId": "15",
+    "flightNumber": "EZY8201",
+    "airportCode": "LTN",
+    "eventType": "aircraftCleaning",
+    "state": "COMPLETED",
+    "eventDateTime": "2026-08-04T07:18:00"
+  },
+  {
+    "eventId": "16",
+    "flightNumber": "EZY8201",
+    "airportCode": "LTN",
+    "eventType": "aircraftLoading",
+    "state": "STARTED",
+    "eventDateTime": "2026-08-04T07:19:00"
+  },
+  {
+    "eventId": "17",
+    "flightNumber": "EZY8201",
+    "airportCode": "LTN",
+    "eventType": "aircraftLoading",
+    "state": "COMPLETED",
+    "eventDateTime": "2026-08-04T07:30:00"
+  },
+  {
+    "eventId": "18",
+    "flightNumber": "EZY8201",
+    "airportCode": "LTN",
+    "eventType": "departurePreparation",
+    "state": "STARTED",
+    "eventDateTime": "2026-08-04T07:31:00"
+  },
+  {
+    "eventId": "19",
+    "flightNumber": "EZY8201",
+    "airportCode": "LTN",
+    "eventType": "departurePreparation",
+    "state": "COMPLETED",
+    "eventDateTime": "2026-08-04T07:36:00"
+  },
+  {
+    "eventId": "20",
+    "flightNumber": "EZY8201",
+    "airportCode": "LTN",
+    "eventType": "aircraftDeparture",
+    "state": "COMPLETED",
+    "eventDateTime": "2026-08-04T07:40:00"
+  }
+]
